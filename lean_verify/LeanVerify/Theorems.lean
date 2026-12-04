@@ -1,0 +1,8 @@
+import LeanVerify.Refinement
+namespace LeanVerify
+#print axioms dirham_reentrancy_blocked
+#print axioms dirham_underpaid_rejected
+#print axioms dirham_zero_owner_rejected
+#print axioms dirham_mint_preserves_cap
+#print axioms dirham_mint_conserves_supply_diff
+end LeanVerify
